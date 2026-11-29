@@ -82,6 +82,36 @@
 		<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
 		<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 
+		<!-- Brand + align the embedded HubSpot lead form -->
+		<style>
+		  .hs-finxis-lead { width: 100%; max-width: 100%; margin-top: 8px; }
+		  .hs-finxis-lead form { display: flex; flex-direction: column; gap: 14px; }
+		  .hs-finxis-lead fieldset { max-width: 100% !important; }
+		  .hs-finxis-lead .hs-form-field { margin: 0; width: 100% !important; float: none !important; }
+		  .hs-finxis-lead .hs-form-field > label { display: block; font-size: 13px; font-weight: 600; color: #0f172a; margin-bottom: 6px; }
+		  .hs-finxis-lead input[type="text"],
+		  .hs-finxis-lead input[type="email"],
+		  .hs-finxis-lead input[type="tel"],
+		  .hs-finxis-lead input[type="number"],
+		  .hs-finxis-lead textarea,
+		  .hs-finxis-lead select {
+		    width: 100% !important; box-sizing: border-box; padding: 10px 12px;
+		    border: 1px solid #e2e8f0; border-radius: 8px; font-size: 14px; color: #0f172a; background: #fff;
+		  }
+		  .hs-finxis-lead textarea { min-height: 96px; resize: vertical; }
+		  .hs-finxis-lead input:focus, .hs-finxis-lead textarea:focus, .hs-finxis-lead select:focus {
+		    outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,.15);
+		  }
+		  .hs-finxis-lead .hs-button, .hs-finxis-lead input[type="submit"] {
+		    width: 100%; background: #2563eb; color: #fff; border: none; padding: 12px 20px;
+		    border-radius: 8px; font-weight: 600; font-size: 15px; cursor: pointer; transition: background .15s ease; margin-top: 4px;
+		  }
+		  .hs-finxis-lead .hs-button:hover, .hs-finxis-lead input[type="submit"]:hover { background: #1e40af; }
+		  .hs-finxis-lead .hs-error-msg, .hs-finxis-lead .hs-error-msgs label { color: #ef4444; font-size: 12px; margin-top: 4px; }
+		  .hs-finxis-lead ul.inputs-list { list-style: none; margin: 0; padding: 0; }
+		  .hs-finxis-lead .hs-richtext { color: #475569; font-size: 14px; margin-bottom: 4px; }
+		</style>
+
 		<!-- HubSpot lead form (replaces the legacy Supabase query form) -->
 		<script src="https://js-na2.hsforms.net/forms/embed/248182110.js" defer></script>
 		<script>
