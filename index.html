@@ -107,14 +107,15 @@
 		      if (!isLeadForm(f)) continue;
 		      var next = f.nextElementSibling;
 		      if (next && next.classList && next.classList.contains('hs-finxis-lead')) continue; // already mounted (self-healing)
+		      f.style.display = 'none'; // remove the legacy form immediately
 		      var holder = makeHolder();
-		      try { f.parentNode.insertBefore(holder, f.nextSibling); } catch (e) { continue; }
+		      try { f.parentNode.insertBefore(holder, f.nextSibling); } catch (e) { f.style.display = ''; continue; }
 		      (function (frm, hld) {
 		        var tries = 0;
 		        var t = setInterval(function () {
 		          tries++;
-		          if (hld.querySelector('form, iframe, .hsForm, input')) { frm.style.display = 'none'; clearInterval(t); }
-		          else if (tries > 40) { clearInterval(t); } // ~20s; if HubSpot never renders, keep the legacy form visible
+		          if (hld.querySelector('form, iframe, .hsForm, input')) { clearInterval(t); }      // HubSpot rendered
+		          else if (tries > 40) { frm.style.display = ''; clearInterval(t); }                // safety net: HubSpot never loaded, restore legacy form
 		        }, 500);
 		      })(f, holder);
 		    }
