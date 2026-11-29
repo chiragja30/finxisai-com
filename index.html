@@ -82,6 +82,52 @@
 		<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
 		<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 
+		<!-- HubSpot lead form (replaces the legacy Supabase query form) -->
+		<script src="https://js-na2.hsforms.net/forms/embed/248182110.js" defer></script>
+		<script>
+		(function () {
+		  var CFG = { region: "na2", portalId: "248182110", formId: "ed637ce3-5b97-4515-b6c4-234f795c40e7" };
+		  function isLeadForm(f) {
+		    return !!(f.querySelector('input[name="email"]') &&
+		              f.querySelector('input[name="company"]') &&
+		              !f.closest('.hs-form-frame'));
+		  }
+		  function makeHolder() {
+		    var d = document.createElement('div');
+		    d.className = 'hs-form-frame hs-finxis-lead';
+		    d.setAttribute('data-region', CFG.region);
+		    d.setAttribute('data-portal-id', CFG.portalId);
+		    d.setAttribute('data-form-id', CFG.formId);
+		    return d;
+		  }
+		  function process() {
+		    var forms = document.querySelectorAll('form');
+		    for (var i = 0; i < forms.length; i++) {
+		      var f = forms[i];
+		      if (!isLeadForm(f)) continue;
+		      var next = f.nextElementSibling;
+		      if (next && next.classList && next.classList.contains('hs-finxis-lead')) continue; // already mounted (self-healing)
+		      var holder = makeHolder();
+		      try { f.parentNode.insertBefore(holder, f.nextSibling); } catch (e) { continue; }
+		      (function (frm, hld) {
+		        var tries = 0;
+		        var t = setInterval(function () {
+		          tries++;
+		          if (hld.querySelector('form, iframe, .hsForm, input')) { frm.style.display = 'none'; clearInterval(t); }
+		          else if (tries > 40) { clearInterval(t); } // ~20s; if HubSpot never renders, keep the legacy form visible
+		        }, 500);
+		      })(f, holder);
+		    }
+		  }
+		  function start() {
+		    try { new MutationObserver(process).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
+		    process();
+		  }
+		  if (document.body) start();
+		  else document.addEventListener('DOMContentLoaded', start);
+		})();
+		</script>
+
 		<!-- App -->
 		<script type="module" crossorigin src="/assets/index-dda30bc2.js"></script>
 		<link rel="stylesheet" href="/assets/index-19dd601a.css">
