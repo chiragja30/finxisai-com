@@ -1,23 +1,45 @@
-## Pages
-- [| FinxisAI](/funnel): No description available
-- [| FinxisAI](/location): No description available
-- [| FinxisAI Case Study](/casestudy): No description available
-- [| FinxisAI Partner Program](/partnership): No description available
-- [About FinxisAI | Our Mission & Team](/about): Meet the team behind FinxisAI. We combine expert CPA oversight with advanced AI to revolutionize financial operations for businesses.
-- [Billing - FinxisAI Client Portal](/clientbilling): No description available
-- [Careers - Join FinxisAI](/careers): Join the FinxisAI team and help us build the future of financial automation. Explore our open positions.
-- [Case Studies | FinxisAI Success Stories](/casestudies): See how businesses automate finance with FinxisAI. Real results from SaaS, E-commerce, and Agencies using our AI platform.
-- [Connecting to QuickBooks...](/quickbookscallback): No description available
-- [Definition`} | FinxisAI Glossary](/glossaryterm): No description available
-- [Documents - FinxisAI](/clientdocuments): No description available
-- [Financial Services Guides | FinxisAI Blog](/blogcategory): No description available
-- [Get Started with FinxisAI | Onboarding](/onboarding): Start your journey with FinxisAI. Configure your AI bookkeeping and financial automation package in minutes.
-- [Industry Solutions & Funnels | FinxisAI](/funnellist): Explore our specialized financial solutions for SaaS, E-Commerce, Startups, CPA Firms, and Small Businesses.
-- [Integrations - FinxisAI Client Portal](/clientintegrations): No description available
-- [Login - FinxisAI](/login): No description available
-- [Professional Dashboard - FinxisAI Client Portal](/clientdashboard): No description available
-- [Reports - FinxisAI Client Portal](/clientreports): No description available
-- [Settings - FinxisAI Client Portal](/clientsettings): No description available
-- [Small Business Financial Automation | FinxisAI](/solutionssmb): Get your finances on autopilot with FinxisAI. Real-time dashboards, automated bookkeeping, and AI-powered insights to help your business grow.
-- [Upcoming Compliance Deadlines | FinxisAI](/compliancedeadlines): Stay ahead of regulatory requirements with our comprehensive guide to financial and tax deadlines for USA, UK, Australia, Netherlands, Egypt, and UAE.
-- [US Company Formation | FinxisAI](/formationservices): Form your US LLC or C-Corp from anywhere in the world. Includes Bookkeeping, Tax Filing, EIN, Registered Agent, and US Bank Account support.
+# FinxisAI
+
+> FinxisAI is an AI-enabled bookkeeping, accounting and tax-automation platform that pairs artificial intelligence with professional CPA oversight. It serves CPA/accounting firms (outsourced and white-label support) and small-to-midsize businesses across the USA, UK, Canada, Australia, Netherlands, Egypt and UAE.
+
+Core capabilities: automated transaction categorization, bank reconciliation, document AI/OCR for invoices and receipts, tax preparation support, virtual CFO reporting, and real-time financial dashboards — always reviewed by licensed accountants.
+
+## Core pages
+- [FinxisAI — Home](https://finxisai.com/): AI-enabled bookkeeping, accounting and tax automation with expert CPA oversight for CPA firms and SMBs.
+- [Pricing](https://finxisai.com/pricing): Plans and pricing for FinxisAI bookkeeping, accounting and virtual CFO services.
+- [Contact](https://finxisai.com/contact): Talk to the team, request a demo, or get support.
+- [US Company Formation](https://finxisai.com/formation): Form a US LLC or C-Corp from anywhere — includes bookkeeping, tax filing, EIN, registered agent and US bank account support.
+
+## Services
+- [AI-Enabled Bookkeeping](https://finxisai.com/services/ai-bookkeeping): Automated, continuously reconciled bookkeeping reviewed by CPAs.
+- [CPA Bookkeeping Support](https://finxisai.com/services/cpa-bookkeeping): Bookkeeping production support built for CPA and accounting firms.
+- [CPA Outsourced Support](https://finxisai.com/services/cpa-outsourced-support): Outsourced back-office capacity for CPA firms.
+- [Tax Preparation](https://finxisai.com/services/tax-preparation): AI-assisted tax preparation with professional review.
+- [Virtual CFO](https://finxisai.com/services/virtual-cfo): Fractional CFO-level reporting, forecasting and financial insight.
+
+## Solutions
+- [Solutions for CPA Firms](https://finxisai.com/solutions/cpa): Scale your firm's capacity with AI-enabled accounting and white-label support.
+- [Solutions for Small Businesses](https://finxisai.com/solutions/smb): Real-time dashboards, automated bookkeeping and AI insights for SMBs.
+- [Tax Advisory](https://finxisai.com/solutions/tax-advisory): Proactive tax planning and advisory support.
+- [Industry Solutions & Funnels](https://finxisai.com/funnels): Specialized solutions for SaaS, E-commerce, Startups, CPA Firms and SMBs.
+
+## Partnerships
+- [CPA White-Label Partner Program](https://finxisai.com/partnerships/cpa-white-label): Offer AI-enabled accounting to your clients under your own brand.
+
+## Resources
+- [Blog](https://finxisai.com/blog): Guides and insights on AI, bookkeeping, accounting and finance operations.
+- [Case Studies](https://finxisai.com/case-studies): How SaaS, e-commerce and agency clients automate finance with FinxisAI.
+- [Comparisons](https://finxisai.com/comparisons): AI-enabled vs manual, offshore, in-house and traditional accounting approaches.
+- [Glossary](https://finxisai.com/glossary): Plain-language definitions of accounting, tax and AI-finance terms.
+- [Compliance Deadlines](https://finxisai.com/resources/compliance-deadlines): Financial and tax deadlines for the USA, UK, Australia, Netherlands, Egypt and UAE.
+- [AI Accounting FAQs](https://finxisai.com/faqs/ai-accounting): Common questions about AI-enabled accounting, accuracy and oversight.
+
+## Company & trust
+- [About FinxisAI](https://finxisai.com/about): The team and mission behind FinxisAI.
+- [Our Process](https://finxisai.com/about/our-process): How FinxisAI combines AI with CPA review.
+- [Professional Oversight](https://finxisai.com/how-we-think/professional-oversight): How licensed accountants review AI-generated work.
+- [Quality Control Framework](https://finxisai.com/how-we-think/quality-control-framework): Controls that keep AI-assisted output accurate.
+- [Data Security & Privacy](https://finxisai.com/how-we-think/data-security-privacy): How client financial data is protected.
+- [AI Responsibility](https://finxisai.com/how-we-think/ai-responsibility): FinxisAI's approach to responsible AI in finance.
+- [Careers](https://finxisai.com/careers): Open roles at FinxisAI.
+- [Privacy Policy](https://finxisai.com/privacy-policy): How FinxisAI collects, uses and protects data.

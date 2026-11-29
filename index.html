@@ -1,14 +1,72 @@
-
 <!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
-		<link rel="icon" type="image/svg+xml" href="/vite.svg" />
-		<meta name="generator" content="Hostinger Horizons" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Hostinger Horizons</title>
-		
-		<!-- Google tag (gtag.js) -->
+
+		<!-- Primary SEO -->
+		<title>FinxisAI — AI-Enabled Bookkeeping, Accounting &amp; Tax Automation</title>
+		<meta name="description" content="FinxisAI blends expert CPA oversight with AI to automate bookkeeping, bank reconciliation, tax preparation and real-time financial reporting for CPA firms and small businesses." />
+		<meta name="robots" content="index, follow, max-image-preview:large" />
+		<link rel="canonical" href="https://finxisai.com/" />
+		<meta name="theme-color" content="#2563eb" />
+
+		<!-- Icons -->
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="apple-touch-icon" href="/logo.png" />
+
+		<!-- Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="FinxisAI" />
+		<meta property="og:title" content="FinxisAI — AI-Enabled Bookkeeping, Accounting &amp; Tax Automation" />
+		<meta property="og:description" content="Expert CPA oversight plus AI to automate bookkeeping, reconciliation, tax prep and real-time reporting for CPA firms and small businesses." />
+		<meta property="og:url" content="https://finxisai.com/" />
+		<meta property="og:image" content="https://finxisai.com/og-image.png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+
+		<!-- Twitter -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:site" content="@finxisai" />
+		<meta name="twitter:title" content="FinxisAI — AI-Enabled Bookkeeping, Accounting &amp; Tax Automation" />
+		<meta name="twitter:description" content="Expert CPA oversight plus AI to automate bookkeeping, reconciliation, tax prep and real-time reporting for CPA firms and small businesses." />
+		<meta name="twitter:image" content="https://finxisai.com/og-image.png" />
+
+		<!-- Structured data for search &amp; AI answer engines -->
+		<script type="application/ld+json">
+		{
+		  "@context": "https://schema.org",
+		  "@graph": [
+		    {
+		      "@type": "Organization",
+		      "@id": "https://finxisai.com/#organization",
+		      "name": "FinxisAI",
+		      "url": "https://finxisai.com/",
+		      "logo": "https://finxisai.com/logo.png",
+		      "description": "AI-enabled bookkeeping, accounting and tax automation platform combining expert CPA oversight with artificial intelligence for CPA firms and small businesses.",
+		      "sameAs": ["https://twitter.com/finxisai"]
+		    },
+		    {
+		      "@type": "WebSite",
+		      "@id": "https://finxisai.com/#website",
+		      "url": "https://finxisai.com/",
+		      "name": "FinxisAI",
+		      "publisher": { "@id": "https://finxisai.com/#organization" }
+		    },
+		    {
+		      "@type": "SoftwareApplication",
+		      "name": "FinxisAI",
+		      "applicationCategory": "FinanceApplication",
+		      "operatingSystem": "Web",
+		      "description": "AI-enabled bookkeeping, bank reconciliation, tax preparation and real-time financial dashboards with professional CPA oversight.",
+		      "offers": { "@type": "Offer", "priceCurrency": "USD", "category": "SaaS" },
+		      "publisher": { "@id": "https://finxisai.com/#organization" }
+		    }
+		  ]
+		}
+		</script>
+
+		<!-- Google Analytics -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-M30YY328VS"></script>
 		<script>
 		  window.dataLayer = window.dataLayer || [];
@@ -16,166 +74,19 @@
 		  gtag('js', new Date());
 		  gtag('config', 'G-M30YY328VS');
 		</script>
-		
+
+		<!-- Leadsy visitor tag -->
 		<script id="vtag-ai-js" async src="https://r2.leadsy.ai/tag.js" data-pid="60NysdfTPZRN54iB" data-version="062024"></script>
+
+		<!-- Calendly -->
 		<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
 		<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
+		<!-- App -->
 		<script type="module" crossorigin src="/assets/index-dda30bc2.js"></script>
 		<link rel="stylesheet" href="/assets/index-19dd601a.css">
-		<script type="module">
-window.onerror = (message, source, lineno, colno, errorObj) => {
-	const errorDetails = errorObj ? JSON.stringify({
-		name: errorObj.name,
-		message: errorObj.message,
-		stack: errorObj.stack,
-		source,
-		lineno,
-		colno,
-	}) : null;
-
-	window.parent.postMessage({
-		type: 'horizons-runtime-error',
-		message,
-		error: errorDetails
-	}, '*');
-};
-</script>
-		<script type="module">
-const observer = new MutationObserver((mutations) => {
-	for (const mutation of mutations) {
-		for (const addedNode of mutation.addedNodes) {
-			if (
-				addedNode.nodeType === Node.ELEMENT_NODE &&
-				(
-					addedNode.tagName?.toLowerCase() === 'vite-error-overlay' ||
-					addedNode.classList?.contains('backdrop')
-				)
-			) {
-				handleViteOverlay(addedNode);
-			}
-		}
-	}
-});
-
-observer.observe(document.documentElement, {
-	childList: true,
-	subtree: true
-});
-
-function handleViteOverlay(node) {
-	if (!node.shadowRoot) {
-		return;
-	}
-
-	const backdrop = node.shadowRoot.querySelector('.backdrop');
-
-	if (backdrop) {
-		const overlayHtml = backdrop.outerHTML;
-		const parser = new DOMParser();
-		const doc = parser.parseFromString(overlayHtml, 'text/html');
-		const messageBodyElement = doc.querySelector('.message-body');
-		const fileElement = doc.querySelector('.file');
-		const messageText = messageBodyElement ? messageBodyElement.textContent.trim() : '';
-		const fileText = fileElement ? fileElement.textContent.trim() : '';
-		const error = messageText + (fileText ? ' File:' + fileText : '');
-
-		window.parent.postMessage({
-			type: 'horizons-vite-error',
-			error,
-		}, '*');
-	}
-}
-</script>
-		<script type="module">
-const originalConsoleError = console.error;
-console.error = function(...args) {
-	originalConsoleError.apply(console, args);
-
-	let errorString = '';
-
-	for (let i = 0; i < args.length; i++) {
-		const arg = args[i];
-		if (arg instanceof Error) {
-			errorString = arg.stack || `${arg.name}: ${arg.message}`;
-			break;
-		}
-	}
-
-	if (!errorString) {
-		errorString = args.map(arg => typeof arg === 'object' ? JSON.stringify(arg) : String(arg)).join(' ');
-	}
-
-	window.parent.postMessage({
-		type: 'horizons-console-error',
-		error: errorString
-	}, '*');
-};
-</script>
-		<script type="module">
-const originalFetch = window.fetch;
-
-window.fetch = function(...args) {
-	const url = args[0] instanceof Request ? args[0].url : args[0];
-
-	// Skip WebSocket URLs
-	if (url.startsWith('ws:') || url.startsWith('wss:')) {
-		return originalFetch.apply(this, args);
-	}
-
-	return originalFetch.apply(this, args)
-		.then(async response => {
-			const contentType = response.headers.get('Content-Type') || '';
-
-			// Exclude HTML document responses
-			const isDocumentResponse =
-				contentType.includes('text/html') ||
-				contentType.includes('application/xhtml+xml');
-
-			if (!response.ok && !isDocumentResponse) {
-					const responseClone = response.clone();
-					const errorFromRes = await responseClone.text();
-					const requestUrl = response.url;
-					console.error(`Fetch error from ${requestUrl}: ${errorFromRes}`);
-			}
-
-			return response;
-		})
-		.catch(error => {
-			if (!url.match(/.html?$/i)) {
-				console.error(error);
-			}
-
-			throw error;
-		});
-};
-</script>
-		<script type="module">
-if (window.navigation && window.self !== window.top) {
-	window.navigation.addEventListener('navigate', (event) => {
-		const url = event.destination.url;
-
-		try {
-			const destinationUrl = new URL(url);
-			const destinationOrigin = destinationUrl.origin;
-			const currentOrigin = window.location.origin;
-
-			if (destinationOrigin === currentOrigin) {
-				return;
-			}
-		} catch (error) {
-			return;
-		}
-
-		window.parent.postMessage({
-			type: 'horizons-navigation-error',
-			url,
-		}, '*');
-	});
-}
-</script>
 	</head>
 	<body>
 		<div id="root"></div>
-		
 	</body>
 </html>

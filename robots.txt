@@ -1,3 +1,32 @@
+# robots.txt for finxisai.com
+
 User-agent: *
 Allow: /
+
+# Private / application areas — keep out of the index
+Disallow: /login
+Disallow: /callback
+Disallow: /onboarding
+Disallow: /admin/
+Disallow: /client/
+Disallow: /cpa/
+Disallow: /partners/
+Disallow: /partnerships/confirmation
+
+# AI answer engines — explicitly welcome
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://finxisai.com/sitemap.xml
