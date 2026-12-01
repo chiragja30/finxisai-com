@@ -66,6 +66,31 @@
 		}
 		</script>
 
+		<!-- FAQ structured data for search & AI answer engines -->
+		<script type="application/ld+json">
+		{
+		  "@context": "https://schema.org",
+		  "@type": "FAQPage",
+		  "mainEntity": [
+		    {
+		      "@type": "Question",
+		      "name": "How does FinxisAI ensure data security and compliance?",
+		      "acceptedAnswer": { "@type": "Answer", "text": "FinxisAI employs bank-grade encryption, is SOC 2 compliant, and follows strict data protection protocols like GDPR. All data is encrypted in transit and at rest, with regular security audits." }
+		    },
+		    {
+		      "@type": "Question",
+		      "name": "Can FinxisAI integrate with existing accounting software?",
+		      "acceptedAnswer": { "@type": "Answer", "text": "Yes. FinxisAI integrates with QuickBooks, Xero, Sage and others via an API-first approach for smooth data synchronization and workflow continuity." }
+		    },
+		    {
+		      "@type": "Question",
+		      "name": "Can I try FinxisAI before committing to a paid plan?",
+		      "acceptedAnswer": { "@type": "Answer", "text": "Yes. FinxisAI offers a 14-day free trial with full access to all features, no credit card required, plus personalized demos." }
+		    }
+		  ]
+		}
+		</script>
+
 		<!-- Google Analytics -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-M30YY328VS"></script>
 		<script>
@@ -134,6 +159,28 @@
 		  }
 		  if (document.body) start();
 		  else document.addEventListener('DOMContentLoaded', start);
+		})();
+		</script>
+
+		<!-- Hide placeholder/stock testimonials until real ones are added (trust) -->
+		<script>
+		(function () {
+		  var MARK = "saying about FinxisAI"; // testimonials section subtitle
+		  function hide() {
+		    var nodes = document.querySelectorAll("h1,h2,h3,p,span");
+		    for (var i = 0; i < nodes.length; i++) {
+		      if ((nodes[i].textContent || "").indexOf(MARK) !== -1) {
+		        var sec = nodes[i].closest("section") || (nodes[i].parentElement && nodes[i].parentElement.parentElement);
+		        if (sec && !sec.dataset.hidTest) { sec.dataset.hidTest = "1"; sec.style.display = "none"; }
+		        return;
+		      }
+		    }
+		  }
+		  function start() {
+		    try { new MutationObserver(hide).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
+		    hide();
+		  }
+		  if (document.body) start(); else document.addEventListener("DOMContentLoaded", start);
 		})();
 		</script>
 
