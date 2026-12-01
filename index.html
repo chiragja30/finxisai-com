@@ -165,14 +165,22 @@
 		<!-- Hide placeholder/stock testimonials until real ones are added (trust) -->
 		<script>
 		(function () {
-		  var MARK = "saying about FinxisAI"; // testimonials section subtitle
+		  // Markers that identify placeholder/fake testimonial sections (heading text or invented company names)
+		  var MARKS = [
+		    "saying about FinxisAI", "Client Testimonials",
+		    "Williams Accounting", "The Artisan Boutique", "TechRetail Inc.",
+		    "Future Solutions Inc.", "Artisan Coffee Co.", "Creative Studio", "Innovate Tech"
+		  ];
 		  function hide() {
-		    var nodes = document.querySelectorAll("h1,h2,h3,p,span");
+		    var nodes = document.querySelectorAll("h1,h2,h3,h4,p,span,blockquote");
 		    for (var i = 0; i < nodes.length; i++) {
-		      if ((nodes[i].textContent || "").indexOf(MARK) !== -1) {
-		        var sec = nodes[i].closest("section") || (nodes[i].parentElement && nodes[i].parentElement.parentElement);
-		        if (sec && !sec.dataset.hidTest) { sec.dataset.hidTest = "1"; sec.style.display = "none"; }
-		        return;
+		      var txt = nodes[i].textContent || "";
+		      for (var m = 0; m < MARKS.length; m++) {
+		        if (txt.indexOf(MARKS[m]) !== -1) {
+		          var sec = nodes[i].closest("section") || (nodes[i].parentElement && nodes[i].parentElement.parentElement);
+		          if (sec && !sec.dataset.hidTest) { sec.dataset.hidTest = "1"; sec.style.display = "none"; }
+		          break;
+		        }
 		      }
 		    }
 		  }
