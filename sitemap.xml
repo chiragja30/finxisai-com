@@ -612,4 +612,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url><loc>https://finxisai.com/industries/bookkeeping/saas-companies</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/accounting/saas-startups</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/virtual-cfo/saas-businesses</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/bookkeeping/ecommerce-businesses</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/accounting/online-stores</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/sales-tax/ecommerce</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/virtual-cfo/ecommerce-brands</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/bookkeeping/healthcare-practices</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/accounting/medical-dental-clinics</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/payroll/healthcare-providers</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/bookkeeping/marketing-creative-agencies</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/accounting/digital-agencies</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/virtual-cfo/agencies</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/bookkeeping/professional-services</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/industries/accounting/startups</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

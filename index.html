@@ -113,6 +113,16 @@
 		<style>
 		  .hs-finxis-lead { width: 100%; max-width: 100%; margin-top: 8px; min-height: 480px; }
 		  .hs-finxis-lead iframe { width: 100% !important; border: 0; }
+		  /* Nav contrast fix: the header is transparent at the top of the page, which hid the
+		     dark logo and links over dark hero sections (industries, home, by-location). Force a
+		     solid translucent bar at all scroll positions so the logo/links stay readable. */
+		  header.fixed.top-0 {
+		    background: rgba(255, 255, 255, 0.96) !important;
+		    -webkit-backdrop-filter: blur(10px);
+		    backdrop-filter: blur(10px);
+		    box-shadow: 0 1px 3px rgba(2, 6, 23, 0.06);
+		    border-bottom: 1px solid #eef2f7;
+		  }
 		</style>
 
 		<!-- HubSpot lead form (replaces the legacy Supabase query form) -->
