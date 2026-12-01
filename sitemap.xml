@@ -84,6 +84,18 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url><loc>https://finxisai.com/comparisons/ai-bookkeeping-vs-offshore-bookkeeping</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/ai-vs-traditional-bookkeeping</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/in-house-bookkeeper-vs-outsourced-bookkeeping</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/in-house-accountant-vs-outsourced-accounting</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/in-house-finance-team-vs-virtual-cfo</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/ai-assisted-accounting-vs-manual-accounting</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/ai-assisted-reconciliation-vs-manual</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/diy-accounting-software-vs-ai-enabled-services</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/spreadsheet-accounting-vs-ai-enabled</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/traditional-tax-prep-vs-ai-tax-planning</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/freelance-accountant-vs-ai-enabled-firm</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://finxisai.com/comparisons/ai-enabled-accounting-vs-offshore-teams</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url>
     <loc>https://finxisai.com/services/by-industry</loc>
     <lastmod>2026-11-29</lastmod>
