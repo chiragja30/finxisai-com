@@ -76,6 +76,14 @@ li{margin:6px 0}
 .rellinks{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 8px}
 .rellinks a{display:inline-block;padding:10px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;color:var(--brand);text-decoration:none;background:var(--bg)}
 .rellinks a:hover{background:#eef2ff}
+.trustband{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0;margin:0}
+.teyebrow{text-align:center;text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:var(--muted);margin:0 0 20px}
+.trustgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.trustgrid .ts{border-left:3px solid var(--brand);padding:2px 0 2px 14px}
+.trustgrid .ts b{display:block;font-size:15px;margin-bottom:5px;color:var(--ink)}
+.trustgrid .ts span{font-size:13.5px;color:var(--muted);line-height:1.5}
+@media(max-width:820px){.trustgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.trustgrid{grid-template-columns:1fr}}
 .statstrip{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0 4px}
 .statstrip .stat{flex:1;min-width:120px;border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg)}
 .statstrip .num{font-size:22px;font-weight:800;color:var(--brand);line-height:1.1}
@@ -161,6 +169,14 @@ footer .copy{border-top:1px solid #1e293b;margin-top:34px;padding-top:18px;color
 <p>FinxisAI clears the routine matches and flags the exceptions, so your professional confirms the work at a glance and spends real attention where judgment is needed.</p>
 <h2>FAQs</h2>
 <div class="faq"><details><summary>Can reconciliation be trusted to automation?</summary><p>The routine matching, yes — it is more reliable than manual checking at volume. The exceptions still go to a human, with a full audit trail of what was matched and adjusted.</p></details></div>
+<section class="trustband"><div class="wrap">
+<p class="teyebrow">Built for firms that can't afford mistakes</p>
+<div class="trustgrid">
+<div class="ts"><b>Reviewed by professionals</b><span>Every set of books is checked and signed off by a human before it reaches you — AI does the volume, people own the judgment.</span></div>
+<div class="ts"><b>Bank-grade security</b><span>Encryption in transit and at rest, with strict role-based access controls on every account.</span></div>
+<div class="ts"><b>Full audit trail</b><span>Every categorization, match and adjustment is logged and traceable — defensible at review time.</span></div>
+<div class="ts"><b>Your data stays yours</b><span>We never sell or share your clients' financial data. You stay in control, under your brand.</span></div>
+</div></div></section>
 <div class="cta" id="demo"><h2>See FinxisAI on your own client files</h2>
 <p>Book a short walkthrough of categorization and reconciliation, reviewed by a professional. Leave your details and we'll be in touch within one business day.</p>
 <div class="formwrap"><div class="hs-form-frame" data-region="na2" data-portal-id="248182110" data-form-id="ed637ce3-5b97-4515-b6c4-234f795c40e7"></div>

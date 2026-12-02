@@ -76,6 +76,14 @@ li{margin:6px 0}
 .rellinks{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 8px}
 .rellinks a{display:inline-block;padding:10px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:600;color:var(--brand);text-decoration:none;background:var(--bg)}
 .rellinks a:hover{background:#eef2ff}
+.trustband{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0;margin:0}
+.teyebrow{text-align:center;text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:var(--muted);margin:0 0 20px}
+.trustgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.trustgrid .ts{border-left:3px solid var(--brand);padding:2px 0 2px 14px}
+.trustgrid .ts b{display:block;font-size:15px;margin-bottom:5px;color:var(--ink)}
+.trustgrid .ts span{font-size:13.5px;color:var(--muted);line-height:1.5}
+@media(max-width:820px){.trustgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.trustgrid{grid-template-columns:1fr}}
 .statstrip{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0 4px}
 .statstrip .stat{flex:1;min-width:120px;border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg)}
 .statstrip .num{font-size:22px;font-weight:800;color:var(--brand);line-height:1.1}
