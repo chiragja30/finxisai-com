@@ -16,8 +16,9 @@
 <script src="https://js-na2.hsforms.net/forms/embed/248182110.js" defer></script>
 <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/248182110.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-M30YY328VS"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-M30YY328VS');
-window.addEventListener('message',function(e){try{if(e.data&&e.data.type==='hsFormCallback'&&e.data.eventName==='onFormSubmitted'){gtag('event','generate_lead',{method:'hubspot',page_path:location.pathname})}if(e.data&&e.data.event==='calendly.event_scheduled'){gtag('event','generate_lead',{method:'calendly',page_path:location.pathname})}}catch(_){}});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-M30YY328VS');gtag('config','AW-18619729337');
+function finxisLead(m){try{gtag('event','generate_lead',{method:m,page_path:location.pathname});gtag('event','conversion',{'send_to':'AW-18619729337/81IfCMyIksgdELmLyq5F'})}catch(_){}}
+window.addEventListener('message',function(e){if(e.data&&e.data.type==='hsFormCallback'&&e.data.eventName==='onFormSubmitted'){finxisLead('hubspot')}if(e.data&&e.data.event==='calendly.event_scheduled'){finxisLead('calendly')}});</script>
 <style>
 :root{--blue:#2563eb;--indigo:#4f46e5;--ink:#0f172a;--slate:#475569;--mut:#64748b;--line:#e2e8f0;--bg:#f8fafc;--brand:#2563eb;--muted:#64748b}
 *{box-sizing:border-box}
