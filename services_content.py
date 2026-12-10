@@ -439,3 +439,35 @@ SERVICES = {
  "sticky": "Flexible firm capacity — scale any season",
 },
 }
+
+# ---- Real client testimonials (provided by client, consent=Y) ----
+_POOL = {
+ "1":  {"name":"Olivia Bennett","title":"Co-Founder","company":"Northstar Ledger Labs","city":"Denver, CO","quote":"We used to reconcile transactions across three accounts manually. Having the monthly bookkeeping organised in one place has made our review process much more predictable."},
+ "2":  {"name":"Ethan Brooks","title":"Managing Director","company":"Cedarline Studio","city":"Manchester, UK","quote":"The biggest difference has been having clearer month-end reports. I can see what has been paid, what is outstanding and where the business stands without chasing multiple spreadsheets."},
+ "3":  {"name":"Maya Thompson","title":"Owner","company":"Maple & Main Commerce","city":"Toronto, Canada","quote":"Our online orders, fees and refunds were difficult to reconcile across sales channels. The bookkeeping workflow gives us a cleaner view of sales and inventory-related costs."},
+ "4":  {"name":"Liam Carter","title":"Founder","company":"Brightwell Creative Co.","city":"Bristol, UK","quote":"As an agency, we needed consistent records for retainers, contractor costs and client invoices. The organised monthly process has made financial reviews easier to prepare for."},
+ "5":  {"name":"Sophia Reed","title":"Owner","company":"Juniper Field Services","city":"Phoenix, AZ","quote":"Having tax documents and expense records organised throughout the year makes preparation feel less rushed. I have a clearer checklist of what is still needed before filing."},
+ "6":  {"name":"Noah Wilson","title":"Director","company":"Harbourstone Consulting","city":"Leeds, UK","quote":"The support helped us bring receipts, expense categories and bookkeeping records together before tax season. It is easier to review the information when everything follows a consistent process."},
+ "7":  {"name":"Ava Mitchell","title":"Founder","company":"Everpine Wellness Goods","city":"Calgary, Canada","quote":"We wanted a more orderly way to track deductible business expenses and supporting documents. The process gave us a clearer record to review with our tax professional."},
+ "8":  {"name":"Mason Rivera","title":"Owner","company":"Summit Ridge Repairs","city":"Charlotte, NC","quote":"The monthly reports are easier to understand and discuss with our team. Instead of piecing together figures at the last minute, we have a regular process for reviewing the numbers."},
+ "9":  {"name":"Isabella Foster","title":"Founder & CEO","company":"Kitebrook Software","city":"Seattle, WA","quote":"The cash-flow view helps us think beyond the bank balance. We can review upcoming commitments and plan conversations about hiring and operating costs with better context."},
+ "10": {"name":"Oliver Grant","title":"Managing Director","company":"Redfern Digital Works","city":"Edinburgh, UK","quote":"We needed a regular finance rhythm as the company grew. Structured management reporting and forecast discussions give us a more useful basis for planning the next quarter."},
+ "11": {"name":"Charlotte Nguyen","title":"Co-Founder","company":"Lakeview Supply Collective","city":"Vancouver, Canada","quote":"Having revenue, operating costs and cash requirements reviewed together makes planning less reactive. The finance conversations are now more focused on decisions rather than collecting figures."},
+ "12": {"name":"Daniel Price","title":"Managing Partner","company":"Westbridge Accounting Group","city":"Chicago, IL","quote":"Extra bookkeeping capacity gives our team more room to focus on client reviews and advisory work. A consistent handoff and review checklist are especially important for our firm."},
+ "13": {"name":"Amelia Clarke","title":"Partner","company":"Oakwell Tax & Accounts","city":"Birmingham, UK","quote":"We were looking for dependable support with recurring bookkeeping tasks and clear workpapers. The structured workflow makes it easier for our team to review work before it goes to clients."},
+ "14": {"name":"Benjamin Lee","title":"Principal Accountant","company":"Cobalt Shore CPA Services","city":"Ottawa, Canada","quote":"A consistent bookkeeping process helps us keep client ledgers current and identify questions earlier in the month. That makes our internal review process easier to manage."},
+ "15": {"name":"Grace Miller","title":"Founder & Partner","company":"Pinecrest Advisory Partners","city":"Austin, TX","quote":"White-label delivery needs to fit the firm's own standards. Clear task ownership, documented procedures and review points are what make outsourced bookkeeping workable for us."},
+ "16": {"name":"Henry Walsh","title":"Director","company":"Meridian Accountancy Studio","city":"London, UK","quote":"During busy periods, having additional capacity for routine accounting work can help us manage workloads. We value clear communication and knowing which items need a senior review."},
+ "17": {"name":"Emily Laurent","title":"Partner","company":"Stonepath Professional Accounting","city":"Montreal, Canada","quote":"The most useful part is having bookkeeping tasks and open questions organised into a repeatable workflow. It gives our accountants a clearer starting point for client review."},
+}
+_MAP = {
+ "ai-bookkeeping": ("What business owners say about their books", ["1","3","4"]),
+ "tax-preparation": ("What clients say about tax season with us", ["5","6","7"]),
+ "virtual-cfo": ("What founders say about the finance support", ["9","10","11"]),
+ "cpa-support": ("What accounting firms say about partnering with us", ["12","13","17"]),
+ "cpa-bookkeeping": ("What firms say about white-label bookkeeping", ["14","15","17"]),
+ "cpa-outsourced-support": ("What firms say about outsourced support", ["13","16","12"]),
+}
+for _slug,(_sub,_ids) in _MAP.items():
+    SERVICES[_slug]["testi_sub"] = _sub
+    SERVICES[_slug]["testimonials"] = [_POOL[i] for i in _ids]

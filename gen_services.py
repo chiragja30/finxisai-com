@@ -293,16 +293,19 @@ def testi_section(s):
     cards = ""
     for q in s["testimonials"]:
         init = "".join(w[0] for w in q["name"].split()[:2]).upper()
-        cards += f"""<!-- ILLUSTRATIVE testimonial. Replace quote/name/role with a real, verified client and remove the "Illustrative" badge before treating it as genuine. -->
-<div class="quote">
-<span class="illus">Illustrative example</span>
+        role = q["title"]
+        if q.get("company"):
+            role += ", " + q["company"]
+        if q.get("city"):
+            role += " · " + q["city"]
+        cards += f"""<div class="quote">
 <p class="q">&ldquo;{esc(q['quote'])}&rdquo;</p>
-<div class="who"><span class="av">{esc(init)}</span><div><b>{esc(q['name'])}</b><span>{esc(q['role'])}</span></div></div>
+<div class="who"><span class="av">{esc(init)}</span><div><b>{esc(q['name'])}</b><span>{esc(role)}</span></div></div>
 </div>"""
     return f"""<section class="block"><div class="wrap">
 <p class="kicker">What clients say</p>
 <h2>{esc(s['testi_head'])}</h2>
-<p class="sub">These are illustrative examples of the outcomes we aim for. Verified client quotes will replace them as engagements complete.</p>
+<p class="sub">{esc(s['testi_sub'])}</p>
 <div class="quotes">{cards}</div>
 </div></section>"""
 
